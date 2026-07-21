@@ -1,0 +1,18 @@
+{
+  "wheel_id": 82,
+  "structure": "umbrella",
+  "slug": "ballarathomeloanbroker-152",
+  "project": "ballarat-home-loan-broker-b-152",
+  "parent_t1_ref": "ballarathomeloanbroker-001",
+  "node_role": "buffer",
+  "money_target": "ballarathomeloanbroker.com.au",
+  "primary_kw": "ballarat home loan broker",
+  "intended_url": "https://ballarat-home-loan-broker-b-152.surge.sh/",
+  "links": [
+    {
+      "target_url": "https://s3.ap-southeast-2.amazonaws.com/ballarathomeloanbroker-001/ballarat-home-loan-broker.html",
+      "anchor": "ballarat home loan broker",
+      "rel": "follow"
+    }
+  ]
+}
